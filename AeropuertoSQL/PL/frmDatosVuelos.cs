@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -13,6 +14,19 @@ namespace AeropuertoSQL.PL
 {
     public partial class frmDatosVuelos : Form
     {
+        private void dataGridView2_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void txtBusqueda_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
 
         public frmDatosVuelos()
         {
@@ -75,12 +89,7 @@ namespace AeropuertoSQL.PL
                 return;
             }
 
-            DialogResult confirmacion = MessageBox.Show(
-                "¿Estás seguro de que deseas eliminar este dato?",
-                "Confirmar eliminación",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question
-            );
+            DialogResult confirmacion = MessageBox.Show("¿Estás seguro de que deseas eliminar este dato?", "Confirmar eliminación", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (confirmacion == DialogResult.Yes)
             {
@@ -106,9 +115,17 @@ namespace AeropuertoSQL.PL
             }
         }
 
-        private void dataGridView2_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        private void txtBusqueda_KeyDown(object sender, KeyEventArgs e)
         {
-
+            using (SqlConnection conexion = new Conexion().conectar())
+            {
+                string query = @"SELECT * FROM Aviones WHERE idAvion LIKE @idAvion";
+                SqlDataAdapter adapter = new SqlDataAdapter(query, conexion);
+                adapter.SelectCommand.Parameters.AddWithValue("@idAvion", "%" + txtBusqueda.Text + "%");
+                DataTable dataTable = new DataTable();
+                adapter.Fill(dataTable);
+                dataGridView2.DataSource = dataTable;
+            }
         }
     }
 }

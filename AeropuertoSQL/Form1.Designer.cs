@@ -34,10 +34,11 @@
             // 
             // btnVuelos
             // 
-            this.btnVuelos.Location = new System.Drawing.Point(490, 208);
+            this.btnVuelos.Font = new System.Drawing.Font("Franklin Gothic Medium", 28F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVuelos.Location = new System.Drawing.Point(641, 375);
             this.btnVuelos.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnVuelos.Name = "btnVuelos";
-            this.btnVuelos.Size = new System.Drawing.Size(180, 165);
+            this.btnVuelos.Size = new System.Drawing.Size(300, 300);
             this.btnVuelos.TabIndex = 0;
             this.btnVuelos.Text = "Vuelos";
             this.btnVuelos.UseVisualStyleBackColor = true;
@@ -45,10 +46,11 @@
             // 
             // btnDatosVuelos
             // 
-            this.btnDatosVuelos.Location = new System.Drawing.Point(678, 208);
+            this.btnDatosVuelos.Font = new System.Drawing.Font("Franklin Gothic Medium", 28F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDatosVuelos.Location = new System.Drawing.Point(959, 375);
             this.btnDatosVuelos.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnDatosVuelos.Name = "btnDatosVuelos";
-            this.btnDatosVuelos.Size = new System.Drawing.Size(168, 165);
+            this.btnDatosVuelos.Size = new System.Drawing.Size(300, 300);
             this.btnDatosVuelos.TabIndex = 1;
             this.btnDatosVuelos.Text = "Datos de los Vuelos";
             this.btnDatosVuelos.UseVisualStyleBackColor = true;
