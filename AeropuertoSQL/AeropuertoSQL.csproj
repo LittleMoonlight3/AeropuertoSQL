@@ -48,6 +48,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DAL\Aerolineas.cs" />
     <Compile Include="DAL\Pasajeros.cs" />
     <Compile Include="DAL\DatosVuelos.cs" />
     <Compile Include="DAL\Conexion.cs" />
@@ -56,6 +57,12 @@
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PL\frmAerolineas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PL\frmAerolineas.Designer.cs">
+      <DependentUpon>frmAerolineas.cs</DependentUpon>
     </Compile>
     <Compile Include="PL\frmPasajeros.cs">
       <SubType>Form</SubType>
@@ -80,6 +87,9 @@
     <Compile Include="DAL\Vuelos.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PL\frmAerolineas.resx">
+      <DependentUpon>frmAerolineas.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="PL\frmPasajeros.resx">
       <DependentUpon>frmPasajeros.cs</DependentUpon>

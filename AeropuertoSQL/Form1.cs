@@ -35,5 +35,16 @@ namespace AeropuertoSQL
             frmPasajeros ventanaPasajeros = new frmPasajeros();
             ventanaPasajeros.Show();
         }
+
+        private void btnAerolineas_Click(object sender, EventArgs e)
+        {
+            frmAerolineas ventanaAerolineas = new frmAerolineas();
+            ventanaAerolineas.Show();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
