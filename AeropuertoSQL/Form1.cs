@@ -29,5 +29,11 @@ namespace AeropuertoSQL
             frmDatosVuelos ventanaDatosVuelos = new frmDatosVuelos();
             ventanaDatosVuelos.Show();
         }
+
+        private void btnPasajeros_Click(object sender, EventArgs e)
+        {
+            frmPasajeros ventanaPasajeros = new frmPasajeros();
+            ventanaPasajeros.Show();
+        }
     }
 }
